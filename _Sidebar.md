@@ -8,6 +8,6 @@
 
 <h2>🧫 Plugin setup</h2>
 <ul>
-<li>🧫 <a href="https://github.com/Azlagor322/LiteMatter/wiki/World-Template">Generators</a></li>
+<li>🧫 <a href="https://github.com/Azlagor322/LiteMatter/wiki/Generators">Generators</a></li>
 </ul>
 
