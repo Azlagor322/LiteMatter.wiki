@@ -1,1 +1,1 @@
-Welcome to the LiteDungeon wiki!  
+Welcome to the LiteMatter wiki!  
