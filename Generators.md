@@ -1,7 +1,7 @@
 # Mechanics of Generators
 Once the generator is installed, it is initialized in memory. If the generator produces matter, it works even when the chunks are turned off. It does not load chunks and processes all information in the internal LiteMatter environment. So players can leave their generators and exit the game so that the energy accumulates
 # Generator creation
-1. Run command `/lmatter menu` and create a new generator
+1. Run command `/lmatter menu` and create a new generator  
    <img src="https://cdn.discordapp.com/attachments/1111777792342900807/1186293457845760010/image.png" alt="drawing" width="400"/>  
    <img src="https://cdn.discordapp.com/attachments/1111777792342900807/1186294115600715837/image.png" alt="drawing" width="400"/>  
 2. Next, go to edit your generator  
