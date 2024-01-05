@@ -3,7 +3,7 @@ Generators do not require loading chunks, so they will generate pixels whenever 
 The generator contains containers for pixels. In each container, you can either destroy items or reassemble them if you have set a price for them. You can also install custom crafts that require several units of containers for assembly.
 # Generator creation
 1. Let's make a monster recycler. It processes parts of monsters into pixels, after which you can reassemble them or craft yourself a legendary weapon.  
-   Run command `/lmatter menu` and create a new generator
+   Run command `/lmatter menu` and create a new generator  
    <img src="https://cdn.discordapp.com/attachments/1111777792342900807/1192834160197390480/image.png" alt="drawing" width="400"/>  
    I use the ItemEdit plugin to set the item name and description and then set it as a generator item  
    <img src="https://cdn.discordapp.com/attachments/1111777792342900807/1192834278183141477/image.png" alt="drawing" width="400"/>
