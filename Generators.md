@@ -1,30 +1,27 @@
 # Mechanics of Generators
-Once the generator is installed, it is initialized in memory. If the generator produces matter, it works even when the chunks are turned off. It does not load chunks and processes all information in the internal LiteMatter environment. So players can leave their generators and exit the game so that the energy accumulates
+Generators do not require loading chunks, so they will generate pixels whenever the server is running, until the internal storage is full.  
+The generator contains containers for pixels. In each container, you can either destroy items or reassemble them if you have set a price for them. You can also install custom crafts that require several units of containers for assembly.
 # Generator creation
-1. Run command `/lmatter menu` and create a new generator  
-   <img src="https://cdn.discordapp.com/attachments/1111777792342900807/1186293457845760010/image.png" alt="drawing" width="400"/>  
-   <img src="https://cdn.discordapp.com/attachments/1111777792342900807/1186294115600715837/image.png" alt="drawing" width="400"/>  
-2. Next, go to edit your generator  
-   <img src="https://cdn.discordapp.com/attachments/1111777792342900807/1186295684421386250/image.png" alt="drawing" width="400"/>  
-   1 - Get a generator or set its item  
-   2 - Change maximum matter capacity  
-   3 - Change matter accumulation per second  
-   4 - Determine what items the generator consumes and produces
-3. Create in advance an item that will be used for the generator and move it to the GUI  
-   Just place the required items in the GUI  
-   <img src="https://cdn.discordapp.com/attachments/1111777792342900807/1186296284647268454/image.png" alt="drawing" width="400"/>  
-   Now let's set the cost of creating a sword to 100. And the cost of destroying netherite components. If the creation cost is zero, then these items cannot be created in the generator  
-   <img src="https://cdn.discordapp.com/attachments/1111777792342900807/1186296720640966826/image.png" alt="drawing" width="400"/>  
-4. Now let's go to the item creation point and add the necessary components. For example, let's create a generator that consumes netherite components and can generate a sword with enchantments for us  
-   <img src="https://cdn.discordapp.com/attachments/1111777792342900807/1186297728427380796/image.png" alt="drawing" width="400"/>  
-   <img src="https://cdn.discordapp.com/attachments/1111777792342900807/1186298522547519488/image.png" alt="drawing" width="400"/>
-5. Great, everything is ready. Now give yourself a generator through the GUI and place it in the world. Use it (Right-Click)    
-   <img src="https://cdn.discordapp.com/attachments/1111777792342900807/1186299114812608542/image.png" alt="drawing" width="400"/>  
-   Now our generator consumes netherite and can create a sword for us https://youtu.be/Dm3BTUn6EcI
+1. Let's make a monster recycler. It processes parts of monsters into pixels, after which you can reassemble them or craft yourself a legendary weapon.  
+   Run command `/lmatter menu` and create a new generator
+   <img src="https://cdn.discordapp.com/attachments/1111777792342900807/1192834160197390480/image.png" alt="drawing" width="400"/>  
+   I use the ItemEdit plugin to set the item name and description and then set it as a generator item  
+   <img src="https://cdn.discordapp.com/attachments/1111777792342900807/1192834278183141477/image.png" alt="drawing" width="400"/>
+2. Now let's add 2 containers. The first one will collect pixels from parts of monsters (bones, spider eyes, etc.), and the second container will accept netherite so that we can create legendary weapons for ourselves  
+   <img src="https://cdn.discordapp.com/attachments/1111777792342900807/1192835004586278922/image.png" alt="drawing" width="400"/>  
+   <img src="https://cdn.discordapp.com/attachments/1111777792342900807/1192835070847897671/image.png" alt="drawing" width="400"/>  
+   These containers are empty for now, let's set them up  
+   Set ID `&cMonsters` and Display Name `&cMonsters: &7[ &3%now_storage% &7| %max_storage% ]`  
+   We’ll also take parts of the monsters and move them to the GUI to set the price  
+   <img src="https://cdn.discordapp.com/attachments/1111777792342900807/1192835994194550784/image.png" alt="drawing" width="400"/>  
+   We'll do the same for the netherite container.
+3. Great! Now let's create a custom craft. To do this, let’s create a rare sword for ourselves in advance to move it to the GUI  
+   <img src="https://cdn.discordapp.com/attachments/1111777792342900807/1192837072537534494/image.png" alt="drawing" width="400"/>  
+   <img src="https://cdn.discordapp.com/attachments/1111777792342900807/1192837117622108211/image.png" alt="drawing" width="400"/>  
+   Now let's set the price for this item using 2 containers  
+   <img src="https://cdn.discordapp.com/attachments/1111777792342900807/1192841071865106442/image.png" alt="drawing" width="400"/>  
+   <img src="https://cdn.discordapp.com/attachments/1111777792342900807/1192840775671754793/image.png" alt="drawing" width="400"/>  
+4. Great! Now we give a generator through the GUI and place it in the world.
 # Config
-You can allow the destruction of all items, for this the generator will receive a base cost https://youtu.be/Dm3BTUn6EcI  
-<img src="https://cdn.discordapp.com/attachments/1111777792342900807/1186308746922696794/image.png" alt="drawing" width="400"/>  
-# Tips
-The terms "Generator" and "Matter" are abstract, you can change these concepts to add interesting mechanics. Below are examples  
-Witch's cauldron: https://youtu.be/6m7NgZICKvo  
-BTC Miner: https://youtu.be/F-HSSIwx8d0  
+You can also set a base price for all items. Then the generator will destroy any items    
+<img src="https://cdn.discordapp.com/attachments/1111777792342900807/1192842028199981237/image.png" alt="drawing" width="400"/>
